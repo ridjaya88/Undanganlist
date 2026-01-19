@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan - Siap Cetak</title>
+    <style>
+        @page {
+            size: A4 landscape;
+            margin: 0.2cm;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Times New Roman', serif;
+            background: white;
+        }
+        
+        .page {
+            width: 297mm;
+            height: 210mm;
+            padding: 0.2cm;
+            page-break-after: always;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .page:last-child {
+            page-break-after: auto;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            grid-template-rows: repeat(7, 1fr);
+            gap: 0;
+            height: 100%;
+            width: 100%;
+        }
+        
+        .cell {
+            border: 1px solid #ccc;
+            padding: 8px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            font-size: 11pt;
+        }
+        
+        .cell .label {
+            margin-bottom: 4px;
+        }
+        
+        .cell .name {
+            font-weight: normal;
+            line-height: 1.3;
+        }
+        
+        .cell .location {
+            margin-top: 4px;
+            font-style: italic;
+        }
+        
+        @media print {
+            body {
+                margin: 0;
+                padding: 0;
+            }
+            
+            .page {
+                margin: 0;
+            }
+            
+            .no-print {
+                display: none;
+            }
+        }
+        
+        .print-button {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 12px 24px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+        
+        .print-button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <button class="print-button no-print" onclick="window.print()">🖨️ Cetak Dokumen</button>
+
+    <!-- Halaman 1 -->
+    <div class="page">
+        <div class="grid">
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Stanley, S.E., S.SiT., M.M.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">I Nyoman Nelson Giri, S.H., M.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Ir. H. Lalu Suharli, M.M.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">H. Rury Irawan, S.SiT., M.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Wuri Andayani, S.Si.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Reny Tri Andriana, S.P.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Aprilia Paramitha Dewi, S.E.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Weni Ratnasari, A.Md.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Dwinov Satrio Wibowo, S.Kom.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Abdul Rasyid, S.ST., M.H.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Kamisah, S.E.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Ida Rahmayati, S.E.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Budiarti, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Nila Pusparani, A.Md.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Ayun Sundari, S.H.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Palupi Dwi Hariani, A.Md.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Ria Permadani, S.SiT.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Zahrotus Sakinah Wisudawati, A.Md., Kom.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Anik Yuliana Rahmawati, A.Md.Keu.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Rizky Primasari Dewi</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Lalu Oktusti Sandi, S.Kom.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Muhammad Abdul Kadir Jailani, S.P., M.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">I Nengah Sutrisna Manteb</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Desak Putu Terasitha Yani, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Kusmayadi</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Dyah Ayuk Siti Hanivah, S.E.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Ni Made Dwi Puspita Wati, S.Pd.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Rahmatul Ummah, S.P., M.Ec.Dev.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Siti Rahmi Pratiwi, S.T.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Pandu Kuncoro Admaja, S.Tr.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Eko Wahyu Harzian, A.P.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Ahmad Kholilurrahman, A.P.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Septia Rizki Wulandari, A.Md.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Yeni Indrayani Oktaviana, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Rifqia Ngilmi, A.P.</div><div class="location">di Tempat</div></div>
+        </div>
+    </div>
+
+    <!-- Halaman 2 -->
+    <div class="page">
+        <div class="grid">
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Mochamad Risky, S.ST.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Kanti Rahayu, S.S.T.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Murjenah, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Dr. Liza Mayanti Famaldiana, S.H., M.Kn.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Muhammad Ahyar Rosady, S.H.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Astri Hidayati, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Abdul Aziz Qaelani, S.E.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Alfifah Normalita Aisyah, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Nyoman Budayanta, S.Kom.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Panji Nur Rahmat, S.Si., M.Sc.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Baiq Mahyuni F., S.H., M.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Hj. Nurhidayati, S.Sos.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Afwan Anantya Prianggoro, S.Si., M.Sc., M.URP.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Siti Kusrini, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Larasaty Ayu Parsamardhani, S.T.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Lalu Zulhadi</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Rizki Putri Aprili, A.Md.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Rifka Sahnaz Maulida, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Lilik Oktaviani, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Akhmad Taufan Yogiarto, S.H.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Dewi Lestari, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Suhermansyah Putra Wanra, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Ade Sumitro, S.ST., M.M.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Abd. Hamid, S.SiT.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Nopal Febriyan, S.Kom.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Raid Wahyudin</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Muhammad Asgar Suryandana, S.E.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Adina Nabilla Fattin, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Patilah, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">I Komang Asmiarta, S.SiT.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">I Nyoman Sudika Januada, S.ST.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">I Gede Winarta, S.ST., M.Si.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Fitrayudha, S.I.P.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Siti Kemala Rohima, S.H., M.Kn.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Viona Elvia, S.H.</div><div class="location">di Tempat</div></div>
+        </div>
+    </div>
+
+    <!-- Halaman 3 -->
+    <div class="page">
+        <div class="grid">
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Rusi Yusnita, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Baiq Mely Candra, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Lalu Muhammad Andhika Hardani, A.P.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Dyah Hanum Kusrini, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Zulkarnaen, S.Kom.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Putu Juni Swasta, S.SiT., M.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Tria Septiana, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Muhammad Zarnuji, S.Tr.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Didit Apriadi, S.H., M.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Iwan Ayub Juliansyah, S.H.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Lalu Muhamad Ahwazi, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Ainul Yaqin, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Prastowo, A.Md.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Swastika Nugraheni, S.Si.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">M. Agung Rojiun, S.H.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Iskandar, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Ni Gusti Ayu Agung Novita Dhamayanti, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Winardi, S.SiT.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Ghaida Nur Fauziyyah, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">I Komang Suarta, S.E., M.H.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Mohamad Tanzil, S.T.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">I Putu Mahendra Pratama, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Yan Aritami, A.P.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Riyanuar Rosandy, S.Tr.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Lalu Irsan Sobari, S.ST.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Suciati Rizki Adila, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Lalu Makhyaril Huda, S.ST., M.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Dick Atmajaya, S.Kom., M.M.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Yudi Wahyu Miharman, S.ST.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Lalu Firman Sukmajaya, S.H., M.H.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Nugroho Dedy Pratomo, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Halid Aslamudin Putra Utama, S.SiT., M.M.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Miftah Ruli Hartanto, S.E.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">I Wayan Sudiartha, S.ST., M.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Ni Wayan Dewi Anggraeni</div><div class="location">di Tempat</div></div>
+        </div>
+    </div>
+
+    <!-- Halaman 4 -->
+    <div class="page">
+        <div class="grid">
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Anung Anandito, S.T.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Budi Ananda Sani, S.P.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">I Gde Harsana Jaya, S.SiT.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Moh. Fauzi Rahman, S.Sos., M.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">M. Salahuddin, S.H., M.H.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">I Pande Made Aryawan, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Muhammad Shaleh Basyarah, S.H., M.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Syahrul Hidayat, S.TP.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Wira Harykso, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Muhammad Syahrir Rijka, A.Md.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Christine Erlina Rahayu, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">I Made Bagus Nara Kusuma, S.T., M.P.W.K.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Lalu Gigih Fatriansah, S.H., M.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">I Gusti Ayu Rosita Dewi Brata, S.H.</div><div class="location">di Tempat</div></div>
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Dendy Herlan, S.SiT., M.I.P.</div><div class="location">di Tempat</div></div>
+            
+            <div class="cell"><div class="label">Kepada Yth.:</div><div class="name">Sudarman Tono Wirya, S.ST.</div
